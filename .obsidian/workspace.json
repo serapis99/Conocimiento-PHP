@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "109ff5433c8a682f",
+    "type": "split",
+    "children": [
+      {
+        "id": "37b43cbf4bca60ce",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5782ca720de5038b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 Instalación de Laravel CLI"
+            }
+          },
+          {
+            "id": "53c3f6d4b43b330c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 extras/01 cursos/Udemy - Laravel 12 de cero a experto.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Udemy - Laravel 12 de cero a experto"
+            }
+          }
+        ],
+        "stacked": true
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7416e5551fc3f107",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d1ee547c361e8b2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "52ea3617ae374372",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "6d24e94ad4925851",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "4689bf28973a3c93",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "96ca551ac7ac94e9",
+    "type": "split",
+    "children": [
+      {
+        "id": "e35fbf91608ed9cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc11aaa1b3f60d58",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "da9b5252da24cf5a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "25d2a5158c4ceec5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "6f911bd4f96e8417",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "bf05e7abbe78713e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "5782ca720de5038b",
+  "lastOpenFiles": [
+    "00 extras/01 cursos/Udemy - Laravel 12 de cero a experto.md",
+    "04 laravel/01 Instalación de Laravel CLI.md",
+    "01 basico/00 antes de iniciar/05 Instalar visual code.md",
+    "01 basico/00 antes de iniciar/04 Instalar git.md",
+    "01 basico/00 antes de iniciar/03 Instalar node - npm.md",
+    "01 basico/00 antes de iniciar/02 Instalar Composer.md",
+    "01 basico/00 antes de iniciar/01 Instalar Xampp.md",
+    "01 basico/00 antes de iniciar/Adjuntos/Pasted image 20261202163506.png",
+    "01 basico/00 antes de iniciar/Adjuntos/Pasted image 20261202161226.png",
+    "01 basico/00 antes de iniciar/Adjuntos",
+    "README.md",
+    "00 extras/02 certificados/dexus- Dominando Power Automate.pdf",
+    "01 basico/00 antes de iniciar",
+    "01 basico",
+    "00 extras/02 certificados/platzi-power apps y power automate.pdf",
+    "00 extras/01 cursos/Platzi - Curso de Power Apps y Power Automate.md",
+    "00 extras/01 cursos/Daxus latam - Dominando Power App.md"
+  ]
+}
