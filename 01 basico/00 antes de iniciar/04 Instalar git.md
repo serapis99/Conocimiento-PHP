@@ -1,17 +1,16 @@
 ---
-titulo: "Instalar git"
+titulo: Instalar git
 tipo: concepto
 nivel: 🌱
 estado: activo
-fecha_creacion: "2026-12-02"
-ultimo_repaso: "2026-12-02"
+fecha_creacion: 2026-12-02
+ultimo_repaso: 2026-12-02
 frecuencia_repaso: 1
 nivel_dominio: bajo
 tags:
-  - software
-  - automatizacion
+  - git
 aliases:
-  - "Instalar git"
+  - Instalar git
 ---
 # ¿Qué es Git?
 

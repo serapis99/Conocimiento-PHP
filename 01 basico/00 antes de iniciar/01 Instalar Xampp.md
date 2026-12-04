@@ -1,17 +1,17 @@
 ---
-titulo: "Instalar Xampp"
+titulo: Instalar Xampp
 tipo: concepto
 nivel: 🌱
 estado: activo
-fecha_creacion: "2026-12-02"
-ultimo_repaso: "2026-12-02"
+fecha_creacion: 2026-12-02
+ultimo_repaso: 2026-12-02
 frecuencia_repaso: 1
 nivel_dominio: bajo
 tags:
-  - software
-  - automatizacion
+  - php
+  - xampp
 aliases:
-  - "Instalar Xampp"
+  - Instalar Xampp
 ---
 # ¿Qué es XAMPP?
 

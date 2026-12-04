@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "file": "04 laravel/03 Estructura de carpetas de un proyecto Laravel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01 Instalación de Laravel CLI"
+              "title": "03 Estructura de carpetas de un proyecto Laravel"
             }
           },
           {
@@ -36,6 +36,7 @@
             }
           }
         ],
+        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -114,7 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "file": "00 extras/01 cursos/Udemy - Laravel 12 de cero a experto.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "file": "00 extras/01 cursos/Udemy - Laravel 12 de cero a experto.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "04 laravel/01 Instalación de Laravel CLI.md",
+                "file": "00 extras/01 cursos/Udemy - Laravel 12 de cero a experto.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,10 +204,17 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "5782ca720de5038b",
+  "active": "53c3f6d4b43b330c",
   "lastOpenFiles": [
+    "04 laravel/03 Estructura de carpetas de un proyecto Laravel.md",
+    "README.md",
     "00 extras/01 cursos/Udemy - Laravel 12 de cero a experto.md",
+    "01 basico/10 configuraciones/02 Cómo crear un Virtual Host en XAMPP con Apache.md",
+    "01 basico/10 configuraciones/01 Cómo crear dominios virtuales modificando el archivo hosts de Windows.md",
+    "04 laravel/02 crear proyecto laravel.md",
+    "01 basico/10 configuraciones",
     "04 laravel/01 Instalación de Laravel CLI.md",
+    "00 extras/99 plantilla/nota.md",
     "01 basico/00 antes de iniciar/05 Instalar visual code.md",
     "01 basico/00 antes de iniciar/04 Instalar git.md",
     "01 basico/00 antes de iniciar/03 Instalar node - npm.md",
@@ -215,7 +223,6 @@
     "01 basico/00 antes de iniciar/Adjuntos/Pasted image 20261202163506.png",
     "01 basico/00 antes de iniciar/Adjuntos/Pasted image 20261202161226.png",
     "01 basico/00 antes de iniciar/Adjuntos",
-    "README.md",
     "00 extras/02 certificados/dexus- Dominando Power Automate.pdf",
     "01 basico/00 antes de iniciar",
     "01 basico",

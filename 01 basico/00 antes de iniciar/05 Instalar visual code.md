@@ -1,17 +1,16 @@
 ---
-titulo: "instalar visual code"
+titulo: instalar visual code
 tipo: concepto
 nivel: 🌱
 estado: activo
-fecha_creacion: "2026-12-02"
-ultimo_repaso: "2026-12-02"
+fecha_creacion: 2026-12-02
+ultimo_repaso: 2026-12-02
 frecuencia_repaso: 1
 nivel_dominio: bajo
 tags:
-  - software
-  - automatizacion
+  - visual-code
 aliases:
-  - "instalar visual code"
+  - instalar visual code
 ---
 # Visual Studio Code como IDE de desarrollo
 

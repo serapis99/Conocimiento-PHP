@@ -19,4 +19,8 @@ calificación:
 ## Laravel
 
 1. [Instalación de Laravel CLI](../../04%20laravel/01%20Instalación%20de%20Laravel%20CLI.md)
-2. 
+2. [Crear proyecto laravel](../../04%20laravel/02%20crear%20proyecto%20laravel.md)
+3. [Cómo crear dominios virtuales modificando el archivo hosts de Windows](../../01%20basico/10%20configuraciones/01%20Cómo%20crear%20dominios%20virtuales%20modificando%20el%20archivo%20hosts%20de%20Windows.md)
+4. [Cómo crear un Virtual Host en XAMPP con Apache](../../01%20basico/10%20configuraciones/02%20Cómo%20crear%20un%20Virtual%20Host%20en%20XAMPP%20con%20Apache.md)
+5. [Estructura de carpetas de un proyecto Laravel](../../04%20laravel/03%20Estructura%20de%20carpetas%20de%20un%20proyecto%20Laravel.md)
+6. 

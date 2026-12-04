@@ -8,8 +8,7 @@ ultimo_repaso: "{{date}}"
 frecuencia_repaso: 1
 nivel_dominio: bajo
 tags:
-  - software
-  - automatizacion
+  - php
 aliases:
   - "{{title}}"
 ---

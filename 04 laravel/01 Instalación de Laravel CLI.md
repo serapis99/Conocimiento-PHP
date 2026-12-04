@@ -1,17 +1,17 @@
 ---
-titulo: "Instalación de Laravel CLI"
+titulo: Instalación de Laravel CLI
 tipo: concepto
 nivel: 🌱
 estado: activo
-fecha_creacion: "2026-12-02"
-ultimo_repaso: "2026-12-02"
+fecha_creacion: 2026-12-02
+ultimo_repaso: 2026-12-02
 frecuencia_repaso: 1
 nivel_dominio: bajo
 tags:
-  - software
-  - automatizacion
+  - php
+  - laravel
 aliases:
-  - "Instalación de Laravel CLI"
+  - Instalación de Laravel CLI
 ---
 # Instalación de Laravel CLI
 
@@ -27,6 +27,11 @@ powershell -ExecutionPolicy Bypass -c "irm https://laravel.com/install.ps1 | iex
 
 Este comando descarga y ejecuta el instalador oficial de Laravel.
 
+si falla podemos usar: 
+
+```shell
+composer global require laravel/installer
+```
 ### **Verificar la instalación**
 
 Una vez finalizada la instalación, cerramos y volvemos a abrir la terminal para que se actualicen las variables de entorno.
@@ -51,3 +56,4 @@ El instalador nos permitirá configurar diferentes opciones iniciales del proyec
 
 >[!important] **Importante:**
 >Laravel CLI es independiente de la versión del framework. Al crear un proyecto debemos seleccionar o verificar que estamos utilizando Laravel 13.
+

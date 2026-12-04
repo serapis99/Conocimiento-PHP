@@ -1,17 +1,17 @@
 ---
-titulo: "instalar node - npm"
+titulo: instalar node - npm
 tipo: concepto
 nivel: 🌱
 estado: activo
-fecha_creacion: "2026-12-02"
-ultimo_repaso: "2026-12-02"
+fecha_creacion: 2026-12-02
+ultimo_repaso: 2026-12-02
 frecuencia_repaso: 1
 nivel_dominio: bajo
 tags:
-  - software
-  - automatizacion
+  - node
+  - npm
 aliases:
-  - "instalar node - npm"
+  - instalar node - npm
 ---
 # ¿Por qué instalar Node.js y npm para trabajar con Laravel?
 
