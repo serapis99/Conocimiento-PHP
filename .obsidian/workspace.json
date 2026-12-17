@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04 laravel/03 Estructura de carpetas de un proyecto Laravel.md",
+                "file": "04 laravel/13 Agrupación de rutas por controlador en Larave.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "03 Estructura de carpetas de un proyecto Laravel"
+              "title": "13 Agrupación de rutas por controlador en Larave"
             }
           },
           {
@@ -36,7 +36,6 @@
             }
           }
         ],
-        "currentTab": 1,
         "stacked": true
       }
     ],
@@ -204,11 +203,21 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "53c3f6d4b43b330c",
+  "active": "5782ca720de5038b",
   "lastOpenFiles": [
-    "04 laravel/03 Estructura de carpetas de un proyecto Laravel.md",
-    "README.md",
     "00 extras/01 cursos/Udemy - Laravel 12 de cero a experto.md",
+    "04 laravel/13 Agrupación de rutas por controlador en Larave.md",
+    "04 laravel/12 Controladores de una sola acción.md",
+    "04 laravel/11 Patrón de arquitectura MVC en Laravel.md",
+    "04 laravel/10 Rutas CRUD en Laravel.md",
+    "04 laravel/09 Almacenar rutas en caché.md",
+    "04 laravel/08 Rutas con nombre (Named Routes) en Laravel.md",
+    "04 laravel/07 Listar y filtrar rutas en Laravel.md",
+    "04 laravel/06 Proteger rutas con expresiones regulares.md",
+    "04 laravel/05 Parámetros en las rutas de Laravel.md",
+    "04 laravel/04 Rutas en Laravel (Routes).md",
+    "README.md",
+    "04 laravel/03 Estructura de carpetas de un proyecto Laravel.md",
     "01 basico/10 configuraciones/02 Cómo crear un Virtual Host en XAMPP con Apache.md",
     "01 basico/10 configuraciones/01 Cómo crear dominios virtuales modificando el archivo hosts de Windows.md",
     "04 laravel/02 crear proyecto laravel.md",
